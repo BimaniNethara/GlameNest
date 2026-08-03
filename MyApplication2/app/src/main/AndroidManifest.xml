@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.tishani.myapplication2">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication2"
+        tools:targetApi="35">
+
+        <!-- ✅ Launcher Activity -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- ✅ Onboarding -->
+        <activity android:name=".OnboardActivity" android:exported="true" />
+
+        <!-- ✅ Main Home Activity -->
+        <activity android:name=".MainActivity" android:exported="true" />
+
+        <!-- ✅ Other App Screens -->
+        <activity android:name=".activity_Profile" android:exported="true" />
+        <activity android:name=".activity_editProfile" android:exported="true" />
+        <activity android:name=".categoryProductsActivity" android:exported="true" />
+        <activity android:name=".CartViewActivity" android:exported="true" />
+        <activity android:name=".SelectiveAreaActivity" android:exported="true" />
+        <activity android:name=".item_just_for_you" android:exported="true" />
+        <activity android:name=".PaymentActivity" android:exported="true" />
+        <activity android:name=".PaymentDetails" android:exported="true" />
+        <activity android:name=".successful" android:exported="true" />
+        <activity android:name=".MyOffers" android:exported="true" />
+        <activity android:name=".NotSuccess" android:exported="true" />
+        <activity android:name=".PaymentActivity2" android:exported="true" />
+
+        <!-- ✅ Login & Signup Activities from com.example.login1 -->
+        <activity android:name="LoginActivity" android:exported="true" />
+        <activity android:name="Signup" android:exported="true" />
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+
+    </application>
+
+</manifest>
